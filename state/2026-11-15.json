@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-15",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "The MacBook Pro's OLED PWM Problem: When a 'Better' Display Becomes Worse to Use",
+    "selected_link": "https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/",
+    "selected_source": "Hacker News",
+    "virality_score": 92,
+    "why_it_matters": "OLED screens dim by rapidly flickering on and off, which causes hidden eye strain and headaches for developers working long hours.",
+    "hook_angle": "A pricier screen upgrade can actually hurt your daily productivity if it causes eye fatigue and headaches."
+  },
+  "draft": {
+    "hook": "That new OLED laptop screen might look stunning, but it could be the reason your eyes hurt.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "That new OLED laptop screen might look stunning, but it could be the reason your eyes hurt.\n\nMore developers are reporting headaches and eye strain after switching to OLED displays that use screen flickering to control brightness.\n\n\u26a1 \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddd9\ud835\uddf9\ud835\uddf6\ud835\uddf0\ud835\uddf8\ud835\uddf2\ud835\uddff: OLED panels dim by turning pixels on and off rapidly, which tires your eyes fast.\n\ud83d\udca1 \ud835\udde1\ud835\uddfc\ud835\ude01 \ud835\uddd9\ud835\uddfc\ud835\uddff \ud835\uddd8\ud835\ude03\ud835\uddf2\ud835\uddff\ud835\ude06\ud835\uddfc\ud835\uddfb\ud835\uddf2: Even if you can't see the flicker, your brain and eye muscles still react to it.\n\ud83d\udccc \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde7\ud835\uddff\ud835\uddee\ud835\uddf1\ud835\uddf2-\ud835\uddfc\ud835\uddf3\ud835\uddf3: Rich black levels and vivid colors aren't worth daily migraines while coding.\n\nHave you noticed more eye fatigue after upgrading to newer OLED screens?\n\nhttps://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/\n\n#WebDevelopment #SoftwareEngineering #WorkplaceTech"
+  },
+  "email_sent": true
+}

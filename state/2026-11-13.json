@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-13",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "ChatGPT\u2019s new Wallet lets AI agents shop and check out for you",
+    "selected_link": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
+    "selected_source": "TechCrunch",
+    "virality_score": 95,
+    "why_it_matters": "AI agents transitioning from advisors to active financial actors marks the dawn of autonomous agentic commerce.",
+    "hook_angle": "The security, auth delegation, and architectural shift when autonomous agents execute real payments."
+  },
+  "draft": {
+    "hook": "AI agents just crossed the line from writing code to spending real money.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "AI agents just crossed the line from writing code to spending real money.\n\nOpenAI launched ChatGPT Wallet, allowing autonomous agents to make purchases and complete checkouts on your behalf.\n\n\u26a1 \ud835\uddd4\ud835\uddf4\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\uddf6\ud835\uddf0 \ud835\uddd6\ud835\uddfc\ud835\uddfa\ud835\uddfa\ud835\uddf2\ud835\uddff\ud835\uddf0\ud835\uddf2: AI shifts from generating recommendations to executing end-to-end transactions.\n\ud83d\udca1 \ud835\udde1\ud835\uddf2\ud835\ude04 \ud835\udde6\ud835\uddf2\ud835\uddf0\ud835\ude02\ud835\uddff\ud835\uddf6\ud835\ude01\ud835\ude06 \ud835\udde3\ud835\uddee\ud835\uddff\ud835\uddee\ud835\uddf1\ud835\uddf6\ud835\uddf4\ud835\uddfa: Guardrails, transaction thresholds, and auth delegation now define agent reliability.\n\ud83d\udccc \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde0\ud835\uddf2\ud835\uddff\ud835\uddf0\ud835\uddf5\ud835\uddee\ud835\uddfb\ud835\ude01 \ud835\udde6\ud835\uddf5\ud835\uddf6\ud835\uddf3\ud835\ude01: Web checkout flows must now optimize for autonomous bots rather than humans.\n\nWould you give an autonomous agent access to a live credit card with daily spending limits?\n\nhttps://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/\n\n#ArtificialIntelligence #AgenticAI #Fintech"
+  },
+  "email_sent": true
+}

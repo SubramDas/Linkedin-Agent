@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "selected_link": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "selected_source": "Anthropic & OpenAI / Hacker News",
+    "virality_score": 100,
+    "why_it_matters": "Anthropic and OpenAI's unreleased AI models independently uncovered mathematical weaknesses in internet cryptography, accelerating the industry's rush to post-quantum encryption.",
+    "hook_angle": "Post-quantum cryptography isn't just about future quantum computers anymore\u2014AI models are already finding cracks in today's math."
+  },
+  "draft": {
+    "hook": "Anthropic and OpenAI just teamed up for a rare warning about internet security.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Anthropic and OpenAI just teamed up for a rare warning about internet security.\n\nBoth labs revealed their unreleased AI models separately found hidden math weaknesses in encryption we use today, and they reported them to the US government.\n\n\u26a1 \ud835\udde1\ud835\uddfc\ud835\ude01 \ud835\uddee \ud835\udde4\ud835\ude02\ud835\uddee\ud835\uddfb\ud835\ude01\ud835\ude02\ud835\uddfa \ud835\udde7\ud835\uddf5\ud835\uddff\ud835\uddf2\ud835\uddee\ud835\ude01: The cracks are in old math itself, proving AI can hunt down flaws before quantum computers arrive.\n\ud83d\udca1 \ud835\udde1\ud835\uddf2\ud835\ude04 \ud835\udde6\ud835\ude01\ud835\uddee\ud835\uddfb\ud835\uddf1\ud835\uddee\ud835\uddff\ud835\uddf1\ud835\ude00 \ud835\udddb\ud835\uddfc\ud835\uddf9\ud835\uddf1: NIST's newer post-quantum encryption standards use different math and are completely safe.\n\ud83d\udccc \ud835\udde5\ud835\ude02\ud835\ude00\ud835\uddf5 \ud835\ude01\ud835\uddfc \ud835\udde8\ud835\uddfd\ud835\uddf4\ud835\uddff\ud835\uddee\ud835\uddf1\ud835\uddf2: Both AI labs are moving up their own security upgrades to early 2027.\n\nHas your engineering team started planning the switch to post-quantum encryption yet?\n\nhttps://www.anthropic.com/news/joint-statement-cryptography\n\n#CyberSecurity #ArtificialIntelligence #SoftwareEngineering"
+  },
+  "email_sent": true
+}

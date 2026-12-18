@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-23",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Ladybird is now in alpha",
+    "selected_link": "https://ladybird.org/posts/alpha/",
+    "selected_source": "Hacker News / Ladybird.org",
+    "virality_score": 98,
+    "why_it_matters": "For the first time in years, an entirely independent browser engine built from scratch has released public binaries for developers.",
+    "hook_angle": "The Chromium monopoly faces genuine competition as Ladybird drops pre-built alpha binaries for macOS and Linux."
+  },
+  "draft": {
+    "hook": "The web finally has a brand-new browser engine that isn't built on Chrome.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "The web finally has a brand-new browser engine that isn't built on Chrome.\n\nLadybird just launched its first public alpha release for macOS and Linux, giving developers pre-built binaries to test.\n\n\u26a1 \ud835\udded\ud835\uddf2\ud835\uddff\ud835\uddfc \ud835\uddd6\ud835\uddf5\ud835\uddff\ud835\uddfc\ud835\uddfa\ud835\uddf6\ud835\ude02\ud835\uddfa: The entire engine was built from scratch without copying Chrome, WebKit, or Firefox.\n\ud83d\udca1 \ud835\udde1\ud835\uddfc \ud835\uddd5\ud835\ude02\ud835\uddf6\ud835\uddf9\ud835\uddf1 \ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd: You no longer have to compile millions of lines of code just to try it out.\n\ud83d\udccc \ud835\uddd7\ud835\uddf2\ud835\ude03\ud835\udde7\ud835\uddfc\ud835\uddfc\ud835\uddf9\ud835\ude00 \ud835\udde5\ud835\uddf2\ud835\uddee\ud835\uddf1\ud835\ude06: It supports WebDriver and standard developer tools so you can test your sites today.\n\nWill you download Ladybird to see if your web apps work on a new engine?\n\nhttps://ladybird.org/posts/alpha/\n\n#WebDevelopment #OpenSource #SoftwareEngineering"
+  },
+  "email_sent": true
+}

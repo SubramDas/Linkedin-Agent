@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-27",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "AMD Specific Patches for Llama.cpp",
+    "selected_link": "https://devnull.land/amd-specific-llama-cpp",
+    "selected_source": "Hacker News / devnull.land",
+    "virality_score": 92,
+    "why_it_matters": "Hardware-specific forks of llama.cpp are delivering nearly 2x prefill and generation speedups on AMD GPUs compared to generalist inference engines.",
+    "hook_angle": "General-purpose AI engines like llama.cpp and vLLM are getting outpaced by lean, hardware-targeted forks built for specific GPUs."
+  },
+  "draft": {
+    "hook": "You don't need an expensive Nvidia GPU to get fast local AI anymore.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "You don't need an expensive Nvidia GPU to get fast local AI anymore.\n\nDevelopers are building lean, AMD-focused patches for llama.cpp that boost token speed by over 50% on standard Radeon cards.\n\n\u26a1 \ud835\udde1\ud835\uddf2\ud835\uddee\ud835\uddff\ud835\uddf9\ud835\ude06 \ud835\udfee\ud835\ude05 \ud835\uddd9\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff: Prefill speed jumped from 700 to 1,300 tokens per second just by tuning for AMD chips.\n\ud83d\udca1 \ud835\uddea\ud835\uddf5\ud835\ude06 \ud835\uddd9\ud835\uddfc\ud835\uddff\ud835\uddf8\ud835\ude00 \ud835\uddea\ud835\uddf6\ud835\uddfb: Big tools like vLLM and llama.cpp support everything, which leaves real speed on the table.\n\ud83d\udccc \ud835\udde6\ud835\uddfd\ud835\uddf2\ud835\uddf0\ud835\uddf6\ud835\uddee\ud835\uddf9\ud835\uddf6\ud835\ude07\ud835\uddf2\ud835\uddf1 \ud835\uddd9\ud835\ude02\ud835\ude01\ud835\ude02\ud835\uddff\ud835\uddf2: Small, focused engines tuned for one chip family are beating the big do-it-all tools.\n\nAre you running local AI models on AMD cards yet, or still sticking with Nvidia?\n\nhttps://devnull.land/amd-specific-llama-cpp\n\n#LocalLLM #OpenSource #Hardware"
+  },
+  "email_sent": true
+}

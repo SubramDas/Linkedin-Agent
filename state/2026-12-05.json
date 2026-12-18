@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved",
+    "selected_link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "selected_source": "OpenAI / Hacker News",
+    "virality_score": 98,
+    "why_it_matters": "OpenAI published a 177-page preprint and Lean 4 files from an internal AI model claiming to crack a 60-year-old unsolved math problem.",
+    "hook_angle": "AI is moving from writing boilerplate code to proposing 177-page math proofs\u2014now human experts have to verify if it holds up."
+  },
+  "draft": {
+    "hook": "An unreleased OpenAI model just claimed to solve a 60-year-old math problem.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "An unreleased OpenAI model just claimed to solve a 60-year-old math problem.\n\nOpenAI dropped a 177-page paper on GitHub claiming an internal AI disproved the smooth 4D Poincar\u00e9 conjecture, the last open piece of a famous geometry puzzle.\n\n\u26a1 \ud835\udde0\ud835\uddee\ud835\ude00\ud835\ude00\ud835\uddf6\ud835\ude03\ud835\uddf2 \ud835\udde2\ud835\ude02\ud835\ude01\ud835\uddfd\ud835\ude02\ud835\ude01: The AI built a 177-page argument alongside Lean 4 code files to back up its claim.\n\ud83d\udca1 \ud835\udde1\ud835\uddfc\ud835\ude01 \ud835\udde3\ud835\uddff\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddfb \ud835\uddec\ud835\uddf2\ud835\ude01: No human experts have reviewed it yet, and OpenAI warns parts of it might have mistakes.\n\ud83d\udccc \ud835\udde1\ud835\uddf2\ud835\ude04 \ud835\uddd5\ud835\uddfc\ud835\ude01\ud835\ude01\ud835\uddf9\ud835\uddf2\ud835\uddfb\ud835\uddf2\ud835\uddf0\ud835\uddf8: AI can now draft giant proofs fast\u2014the hard part is checking if they are actually true.\n\nHow soon do you think an AI will earn a top math prize on its own?\n\nhttps://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\n\n#ArtificialIntelligence #OpenAI #Mathematics"
+  },
+  "email_sent": true
+}

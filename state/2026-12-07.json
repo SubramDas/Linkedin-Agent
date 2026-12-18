@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+    "selected_link": "https://arxiv.org/abs/2612.06323",
+    "selected_source": "ArXiv AI",
+    "virality_score": 93,
+    "why_it_matters": "Frontier AI assistants score only 2.2% to 13.3% on updating user preferences from natural life events, showing agent memory fails when users don't spell out every change explicitly.",
+    "hook_angle": "Longer context windows and extra reasoning tokens won't fix AI memory if agents cling blindly to old rules instead of adapting to new context."
+  },
+  "draft": {
+    "hook": "Your AI agent remembers what you told it last month\u2014even when your life has clearly changed.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Your AI agent remembers what you told it last month\u2014even when your life has clearly changed.\n\nNew research tested nine top LLMs and found they score just 2% to 13% when updating user preferences from normal conversation clues.\n\n\u26a1 \ud835\udde6\ud835\ude01\ud835\ude02\ud835\uddf0\ud835\uddf8 \ud835\uddfc\ud835\uddfb \ud835\udde2\ud835\uddf9\ud835\uddf1 \ud835\udde5\ud835\ude02\ud835\uddf9\ud835\uddf2\ud835\ude00: Models follow explicit commands well, but ignore clear hints from new life events.\n\ud83d\udca1 \ud835\udde0\ud835\uddfc\ud835\uddff\ud835\uddf2 \ud835\udde7\ud835\uddf5\ud835\uddf6\ud835\uddfb\ud835\uddf8\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddd9\ud835\uddee\ud835\uddf6\ud835\uddf9\ud835\ude00: Giving the AI extra thinking time or bigger memory doesn't fix this blind spot.\n\ud83d\udccc \ud835\udde0\ud835\uddf2\ud835\uddfa\ud835\uddfc\ud835\uddff\ud835\ude06 \ud835\udde1\ud835\uddf2\ud835\uddf2\ud835\uddf1\ud835\ude00 \ud835\udde5\ud835\ude02\ud835\uddf9\ud835\uddf2\ud835\ude00: Real agent memory must know when old facts expire instead of hoarding everything.\n\nHow do you handle outdated facts in your AI agent's memory today?\n\nhttps://arxiv.org/abs/2612.06323\n\n#AgenticAI #ArtificialIntelligence #MachineLearning"
+  },
+  "email_sent": true
+}

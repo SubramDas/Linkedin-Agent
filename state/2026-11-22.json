@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-22",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance",
+    "selected_link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+    "selected_source": "TechCrunch",
+    "virality_score": 96,
+    "why_it_matters": "End-to-end encryption cannot safeguard private chats if OS-level AI assistants can read, screenshot, and index app screens directly from the device.",
+    "hook_angle": "The next frontier of privacy isn't network encryption\u2014it's preventing on-device AI agents from reading user displays."
+  },
+  "draft": {
+    "hook": "End-to-end encryption doesn't help if your phone's AI reads your screen while you chat.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "End-to-end encryption doesn't help if your phone's AI reads your screen while you chat.\n\nSignal rolled out updates to block screenshots on iOS and Android to fight what it calls an \"existential threat\" from OS-level AI surveillance.\n\n\u26a1 \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde6\ud835\uddf0\ud835\uddff\ud835\uddf2\ud835\uddf2\ud835\uddfb \ud835\udddf\ud835\uddf2\ud835\uddee\ud835\uddf8: Modern phone AI can read and index text right off your display, bypassing message encryption.\n\ud83d\udca1 \ud835\uddd5\ud835\uddf9\ud835\uddfc\ud835\uddf0\ud835\uddf8\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\udde6\ud835\uddf6\ud835\uddff\ud835\uddf6 & \ud835\uddd4\ud835\udddc: Signal is turning on screen shields to stop phone assistants from scraping your conversations.\n\ud83d\udccc \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde1\ud835\uddf2\ud835\ude04 \ud835\uddd9\ud835\uddff\ud835\uddfc\ud835\uddfb\ud835\ude01\ud835\uddf6\ud835\uddf2\ud835\uddff: Privacy isn't just about protecting network packets anymore\u2014it's about protecting pixels on the glass.\n\nDo you trust built-in phone AI features with access to your active screen?\n\nhttps://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/\n\n#Privacy #CyberSecurity #MobileDevelopment"
+  },
+  "email_sent": true
+}

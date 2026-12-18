@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-18",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
+    "selected_link": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
+    "selected_source": "TechCrunch",
+    "virality_score": 94,
+    "why_it_matters": "Developers often paste logs and code snippets into AI chats thinking history-off wipes them fast, but 60-day retention creates compliance risks.",
+    "hook_angle": "Why turning history off is no longer a safety shield when pasting code into AI chats."
+  },
+  "draft": {
+    "hook": "Turning off your AI chat history doesn't mean your data is deleted anymore.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Turning off your AI chat history doesn't mean your data is deleted anymore.\n\nGoogle updated Gemini's retention policy to save your chats for 2 full months\u2014up from 72 hours\u2014even with chat history switched off.\n\n\u26a1 \ud835\udddf\ud835\uddfc\ud835\uddfb\ud835\uddf4\ud835\uddf2\ud835\uddff \ud835\udde6\ud835\ude01\ud835\uddfc\ud835\uddff\ud835\uddee\ud835\uddf4\ud835\uddf2: Prompts and uploaded files now stay on Google's servers for 60 days for safety reviews.\n\ud83d\udca1 \ud835\uddd6\ud835\uddfc\ud835\uddf1\ud835\uddf2 \ud835\udddf\ud835\uddf2\ud835\uddee\ud835\uddf8 \ud835\udde5\ud835\uddf6\ud835\ude00\ud835\uddf8: Pasting debug logs, API keys, or private code into chat leaves a trail much longer now.\n\ud83d\udccc \ud835\udde3\ud835\uddff\ud835\uddf6\ud835\ude03\ud835\uddee\ud835\uddf0\ud835\ude06 \ud835\udde6\ud835\uddf5\ud835\uddf6\ud835\uddf3\ud835\ude01: If your team relies on \"history off\" for client privacy, you need to update your guidelines today.\n\nDoes your company allow engineers to paste company code into public AI chats?\n\nhttps://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/\n\n#ArtificialIntelligence #DataPrivacy #SoftwareEngineering"
+  },
+  "email_sent": true
+}

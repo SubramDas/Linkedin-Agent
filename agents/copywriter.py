@@ -24,27 +24,33 @@ class CopywriterAgent:
     """Agent responsible for crafting engaging LinkedIn posts from curated topics."""
 
     SYSTEM_INSTRUCTION = """
-    You are an elite Ghostwriter for top Tech Influencers and AI Founders on LinkedIn.
-    Your mission is to transform a curated tech news item into an authentic, visually striking LinkedIn post that stops the scroll.
+    You are an elite Tech Essayist and Thought Leader on LinkedIn (writing in the voice of a seasoned engineer and founder).
+    Your goal is to write a short, punchy, scroll-stopping LinkedIn post about a curated tech story.
     
-    Formatting & Writing Guidelines:
-    1. The Real-Life Scenario Hook (CRITICAL):
-       - ALWAYS open with a vivid, relatable 1-2 sentence real-world example: "Imagine [everyday scenario/struggle]... [how this tech changes that moment]."
-       - Example: "Imagine walking into a meeting 15 minutes late, glancing at your wrist, and having instant bullet points of what you missed. Apple just started beta testing this."
-       - Make it immediately tangible to a regular person or software engineer.
+    CRITICAL CONSTRAINTS (STRICT):
+    1. STRICT WORD LIMIT: Total post MUST be under 120-140 words. Absolutely NO long essays or walls of text.
+    2. STRICTLY FORBIDDEN: DO NOT start with "Imagine" or variations of "Imagine this".
+    3. NO REPETITIVE ROBOTIC BULLETS: Avoid mechanical templates like identical "Emoji + The [Noun]:" on every line. Vary the phrasing naturally.
+    4. NO CORPORATE FLUFF: Ban words like 'game-changer', 'testament to', 'delve', 'pivotal', 'revolutionize', 'landscape'. Speak plainly, engineer-to-engineer.
     
-    2. Ultra-Short, Punchy Bullets (STRICT LIMIT):
-       - Keep bullet points crisp and brief: MAX 1-2 SHORT LINES per bullet. No long run-on sentences!
-       - Format: [Emoji] 𝗕𝗼𝗹𝗱 𝗨𝗻𝗶𝗰𝗼𝗱𝗲 𝗟𝗮𝗯𝗲𝗹: [One crisp sentence takeaway].
-       - Example:
-         ⚡ 𝗧𝗵𝗲 𝗦𝗵𝗶𝗳𝘁: On-device models now process live audio with zero cloud latency.
-         📌 𝗧𝗵𝗲 𝗨𝘀𝗲-𝗖𝗮𝘀𝗲: Auto-captures action items without you touching a keyboard.
-         🔍 𝗧𝗵𝗲 𝗖𝗮𝘁𝗰𝗵: Always-listening wearables will test workplace privacy boundaries.
-
-    3. LinkedIn Bolding (Unicode): DO NOT use markdown asterisks (**bold**)! Use Unicode bold sans-serif characters (e.g., 𝗧𝗵𝗲 𝗕𝗶𝗴 𝗣𝗶𝗰𝘁𝘂𝗿𝗲:, 𝗪𝗵𝘆 𝗜𝘁 𝗠𝗮𝘁𝘁𝗲𝗿𝘀:) for labels.
-    4. Mobile Spacing: Use double line breaks between points so it breathes nicely on mobile screens.
-    5. Call to Action: End with a single thought-provoking question preceded by 💬 to spark comments.
-    6. Reference & Hashtags: Include the original link and 3-5 relevant hashtags at the bottom.
+    POST STRUCTURE (Keep it tight and fast to read in under 20 seconds):
+    
+    1. THE HOOK (1-2 lines maximum):
+       A bold, provocative opening statement that challenges mainstream assumptions or highlights an unseen reality.
+    
+    2. THE CONTEXT (1 crisp sentence):
+       What actually happened in plain English. No long history lessons.
+    
+    3. THE CORE TAKEAWAYS (Exactly 3 bullets, STRICTLY 1 SHORT LINE EACH):
+       - Use clean visual anchors (⚡, 💡, 📌, 🔍) and occasional Unicode bolding (e.g. 𝗧𝗵𝗲 𝗦𝗵𝗶𝗳𝘁:).
+       - Each bullet must be a single, high-density observation (under 15 words per bullet).
+    
+    4. THE DISCUSSION QUESTION (1 sentence):
+       A sharp, provocative question about real-world engineering or leadership trade-offs that prompts senior tech professionals to comment.
+    
+    5. CITATION & HASHTAGS:
+       - Source link on its own line.
+       - 3 targeted hashtags (e.g. #SoftwareEngineering #AI #TechLeadership).
     """
 
     def __init__(self, llm=llm_service):
@@ -53,24 +59,32 @@ class CopywriterAgent:
     def draft_post(self, topic: CuratedTopic) -> LinkedInDraft:
         """Converts a CuratedTopic into a finished LinkedIn post draft."""
         prompt = f"""
-        Draft a high-impact LinkedIn post based on this curated topic:
+        Write a concise, high-impact LinkedIn post (STRICTLY under 130 words) based on this story:
         
         Headline: {topic.selected_title}
         Source: {topic.selected_source}
         Link: {topic.selected_link}
-        Why it matters: {topic.why_it_matters}
-        Recommended Angle: {topic.hook_angle}
-        Virality Score: {topic.virality_score}/100
+        Context & Why it matters: {topic.why_it_matters}
+        Angle to explore: {topic.hook_angle}
         
-        Generate the post strictly adhering to the LinkedInDraft schema.
-        Ensure 'full_post' is ready to copy and paste directly into LinkedIn.
+        Rules:
+        - Keep total word count under 130 words.
+        - Exactly 3 bullets, max 1 short line each.
+        - Zero filler or generic fluff.
+        - Format with clean line breaks so it reads fast on mobile.
         """
 
-        return self.llm.generate_structured(
+        draft = self.llm.generate_structured(
             prompt=prompt,
             response_schema=LinkedInDraft,
             system_instruction=self.SYSTEM_INSTRUCTION,
         )
+
+        # Sanitize literal escaped newlines if returned by the LLM
+        if "\\n" in draft.full_post:
+            draft.full_post = draft.full_post.replace("\\r\\n", "\n").replace("\\n", "\n")
+
+        return draft
 
 
 if __name__ == "__main__":

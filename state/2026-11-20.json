@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-20",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Language Models Can Rewrite Their Own Weights",
+    "selected_link": "https://arxiv.org/abs/2611.21885",
+    "selected_source": "ArXiv / Hacker News",
+    "virality_score": 99,
+    "why_it_matters": "For the first time, an AI model diagnosed its own mistakes and directly edited its own weights to get smarter without backprop or retraining.",
+    "hook_angle": "The wall between training and inference is breaking as models demonstrate recursive self-improvement."
+  },
+  "draft": {
+    "hook": "AI models don't need to stay frozen after training anymore.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "AI models don't need to stay frozen after training anymore.\n\nResearchers just proved that an AI model can spot its own errors and rewrite its own internal weights to get smarter without any retraining.\n\n\u26a1 \ud835\udded\ud835\uddf2\ud835\uddff\ud835\uddfc \ud835\udde5\ud835\uddf2\ud835\ude01\ud835\uddff\ud835\uddee\ud835\uddf6\ud835\uddfb\ud835\uddf6\ud835\uddfb\ud835\uddf4: The model fixed its own mistakes using forward passes without running expensive backprop.\n\ud83d\udca1 \ud835\udde6\ud835\uddf2\ud835\uddf9\ud835\uddf3-\ud835\udde5\ud835\uddf2\ud835\uddfd\ud835\uddee\ud835\uddf6\ud835\uddff: It successfully healed a broken copy of itself back to 80% accuracy on new tasks.\n\ud83d\udccc \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddd5\ud835\uddf6\ud835\uddf4 \ud835\udde6\ud835\uddf5\ud835\uddf6\ud835\uddf3\ud835\ude01: The wall between training an AI and running it in production is starting to vanish.\n\nWould you trust an AI model in production that updates its own code and weights?\n\nhttps://arxiv.org/abs/2611.21885\n\n#ArtificialIntelligence #MachineLearning #DeepLearning"
+  },
+  "email_sent": true
+}

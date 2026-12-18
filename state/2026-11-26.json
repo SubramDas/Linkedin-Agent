@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-26",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "1Password Security Incident",
+    "selected_link": "https://1password.com/blog/update-on-nov-2026-security-incident",
+    "selected_source": "Hacker News / 1Password Blog",
+    "virality_score": 99,
+    "why_it_matters": "Hackers breached 1Password's backend via a compromised employee GitHub account, highlighting CI/CD risks while proving the value of zero-knowledge architecture.",
+    "hook_angle": "Even when attackers push malicious code to backend servers, zero-knowledge encryption keeps customer vaults locked."
+  },
+  "draft": {
+    "hook": "Hackers got into 1Password's backend\u2014and didn't get a single customer password.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Hackers got into 1Password's backend\u2014and didn't get a single customer password.\n\nAn attacker hijacked an employee's GitHub account, pushed bad code to internal servers, and stole user emails and account metadata.\n\n\u26a1 \ud835\uddda\ud835\uddf6\ud835\ude01\ud835\udddb\ud835\ude02\ud835\uddef \ud835\uddf6\ud835\ude00 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\udde1\ud835\uddf2\ud835\ude04 \ud835\udde7\ud835\uddee\ud835\uddff\ud835\uddf4\ud835\uddf2\ud835\ude01: One stolen developer login gave attackers a direct path to push code into production.\n\ud83d\udca1 \ud835\udded\ud835\uddf2\ud835\uddff\ud835\uddfc-\ud835\uddde\ud835\uddfb\ud835\uddfc\ud835\ude04\ud835\uddf9\ud835\uddf2\ud835\uddf1\ud835\uddf4\ud835\uddf2 \ud835\uddea\ud835\uddfc\ud835\uddfb: Because 1Password never holds your master keys, customer vaults stayed completely locked.\n\ud83d\udccc \ud835\uddea\ud835\uddee\ud835\ude01\ud835\uddf0\ud835\uddf5 \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\udde3\ud835\uddf5\ud835\uddf6\ud835\ude00\ud835\uddf5\ud835\uddf6\ud835\uddfb\ud835\uddf4: Exposed emails and recovery links mean users still need to watch out for fake emails.\n\nHow many layers of protection stand between one stolen GitHub account and your production servers?\n\nhttps://1password.com/blog/update-on-nov-2026-security-incident\n\n#CyberSecurity #SoftwareEngineering #DevSecOps"
+  },
+  "email_sent": true
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-14",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Cleaning an Agent's History Hurts When the World Still Holds the Error",
+    "selected_link": "https://arxiv.org/abs/2611.14654",
+    "selected_source": "ArXiv AI",
+    "virality_score": 94,
+    "why_it_matters": "Compacting or sanitizing an AI agent's memory to save tokens actually degrades performance if the real-world side effects of its mistakes are still active.",
+    "hook_angle": "Stop hiding failed tool executions from your AI agents\u2014real-world state discrepancies make sanitized context deadly."
+  },
+  "draft": {
+    "hook": "Pruning your AI agent's context window to hide its failed tool calls is secretly breaking production runs.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Pruning your AI agent's context window to hide its failed tool calls is secretly breaking production runs.\n\nNew research reveals that sanitizing an agent's history degrades reliability whenever the external environment still carries the side effects of those errors.\n\n\u26a1 \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde6\ud835\ude01\ud835\uddee\ud835\ude01\ud835\uddf2 \ud835\udde0\ud835\uddf6\ud835\ude00\ud835\uddfa\ud835\uddee\ud835\ude01\ud835\uddf0\ud835\uddf5: If an agent creates a faulty file or dirty DB row, wiping the error from its context blinds it to reality.\n\ud83d\udca1 \ud835\uddd6\ud835\uddfc\ud835\uddfb\ud835\ude01\ud835\uddf2\ud835\ude05\ud835\ude01 \ud835\uddd6\ud835\uddfc\ud835\uddfa\ud835\uddfd\ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\udde5\ud835\uddf6\ud835\ude00\ud835\uddf8: Standard summarization algorithms discard \"unsuccessful\" steps that the agent desperately needs for recovery.\n\ud83d\udccc \ud835\uddd8\ud835\uddff\ud835\uddff\ud835\uddfc\ud835\uddff \ud835\udde7\ud835\uddff\ud835\uddee\ud835\uddfb\ud835\ude00\ud835\uddfd\ud835\uddee\ud835\uddff\ud835\uddf2\ud835\uddfb\ud835\uddf0\ud835\ude06: Durable agents need honest execution histories, not pretty, sanitized prompt logs.\n\nAre you preserving failed tool call traces in your agent's memory or aggressively compacting them to save tokens?\n\nhttps://arxiv.org/abs/2611.14654\n\n#AgenticAI #SoftwareEngineering #ArtificialIntelligence"
+  },
+  "email_sent": true
+}

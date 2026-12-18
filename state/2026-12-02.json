@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "selected_link": "https://www.aboutamazon.com/amazon-ergo",
+    "selected_source": "Amazon / Hacker News",
+    "virality_score": 98,
+    "why_it_matters": "Amazon just entered the open-weights AI race with Ergo, a 1.1T-parameter coding model built for agents that hits 400+ tokens per second at / pricing.",
+    "hook_angle": "Big tech cloud giants are now shipping frontier open-weights coding models that developers can either self-host or run at massive speeds on custom silicon."
+  },
+  "draft": {
+    "hook": "Amazon just dropped a frontier open-weights coding model\u2014and you can download it today.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Amazon just dropped a frontier open-weights coding model\u2014and you can download it today.\n\nAWS launched Amazon Ergo, a massive coding and agent model with a 1-million-token context window that runs on Hugging Face or Bedrock.\n\n\u26a1 \ud835\uddd5\ud835\ude02\ud835\uddf6\ud835\uddf9\ud835\ude01 \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\udde6\ud835\uddfd\ud835\uddf2\ud835\uddf2\ud835\uddf1: It hits over 400 tokens per second on Trainium3 chips, with a turbo mode topping 2,200.\n\ud83d\udca1 \ud835\uddd6\ud835\uddf5\ud835\uddf2\ud835\uddee\ud835\uddfd \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\uddd4\ud835\uddf4\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\ude00: At  per million input tokens, running long coding loops won't burn your budget.\n\ud83d\udccc \ud835\udde1\ud835\uddfc \ud835\udddf\ud835\uddfc\ud835\uddf0\ud835\uddf8-\ud835\udddc\ud835\uddfb: Teams can grab the open weights to self-host on vLLM and SGLang anytime.\n\nWould you switch your coding agents to an open-weights model if it is this fast and cheap?\n\nhttps://www.aboutamazon.com/amazon-ergo\n\n#OpenSourceAI #AWS #SoftwareEngineering"
+  },
+  "email_sent": true
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Prelude 9B open European model",
+    "selected_link": "https://openeurollm.eu/blog/prelude-announcement",
+    "selected_source": "OpenEuroLLM / Hacker News",
+    "virality_score": 92,
+    "why_it_matters": "Unlike most open-weights releases, OpenEuroLLM's Prelude 9B shares the actual training data, code, logs, and checkpoints under Apache 2.0.",
+    "hook_angle": "True open-source AI is back\u2014sharing the full 10-trillion-token recipe matters more than just dropping weights."
+  },
+  "draft": {
+    "hook": "Most \"open\" AI models only give you the final weights and hide the recipe. This new model gives you everything.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Most \"open\" AI models only give you the final weights and hide the recipe. This new model gives you everything.\n\nOpenEuroLLM just released Prelude 9B, a 9-billion-parameter AI model trained on 10 trillion tokens across 35 languages under Apache 2.0.\n\n\u26a1 \ud835\udde7\ud835\uddff\ud835\ude02\ud835\uddf2 \ud835\udde2\ud835\uddfd\ud835\uddf2\ud835\uddfb \ud835\udde6\ud835\uddfc\ud835\ude02\ud835\uddff\ud835\uddf0\ud835\uddf2: They shared the training data, code, logs, and every checkpoint\u2014not just the weights.\n\ud83d\udca1 \ud835\uddd5\ud835\ude02\ud835\uddf6\ud835\uddf9\ud835\ude01 \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\udddf\ud835\uddfc\ud835\uddfb\ud835\uddf4 \ud835\uddd6\ud835\uddfc\ud835\uddfb\ud835\ude01\ud835\uddf2\ud835\ude05\ud835\ude01: It supports up to 256,000 tokens and handles 35 European languages cleanly.\n\ud83d\udccc \ud835\udde6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff\ud835\uddf2\ud835\uddf6\ud835\uddf4\ud835\uddfb \ud835\uddd4\ud835\udddc: Europe now has a fully transparent base model any company can inspect and fine-tune.\n\nDoes a model really count as open source if the training data is kept secret?\n\nhttps://openeurollm.eu/blog/prelude-announcement\n\n#OpenSourceAI #MachineLearning #ArtificialIntelligence"
+  },
+  "email_sent": true
+}

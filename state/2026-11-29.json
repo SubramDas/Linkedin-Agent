@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "If you want failover to work well, use it often",
+    "selected_link": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "selected_source": "Hacker News / Benjamin Cane",
+    "virality_score": 91,
+    "why_it_matters": "Standby infrastructure and failover plans often fail silently during real outages unless teams practice triggering failovers during normal operations.",
+    "hook_angle": "An unused failover is a broken failover\u2014making traffic shifts routine exposes hidden bugs before an actual outage hits."
+  },
+  "draft": {
+    "hook": "A backup you never test is broken. Your failover plan is no different.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "A backup you never test is broken. Your failover plan is no different.\n\nA great engineering post explains why standby servers often crash during real outages if teams never practice switching traffic to them.\n\n\u26a1 \ud835\uddda\ud835\uddff\ud835\uddf2\ud835\uddf2\ud835\uddfb \ud835\uddd6\ud835\uddf5\ud835\uddf2\ud835\uddf0\ud835\uddf8\ud835\ude00 \ud835\udddf\ud835\uddf6\ud835\uddf2: A quiet backup server can pass every health check and still choke on live traffic.\n\ud83d\udca1 \ud835\uddd6\ud835\uddfc\ud835\uddfb\ud835\uddf3\ud835\uddf6\ud835\uddf4\ud835\ude00 \ud835\uddd7\ud835\uddff\ud835\uddf6\ud835\uddf3\ud835\ude01: Small firewall rules, stale connections, and cold caches hide until an emergency hits.\n\ud83d\udccc \ud835\udde6\ud835\ude04\ud835\uddf6\ud835\ude01\ud835\uddf0\ud835\uddf5 \ud835\udde2\ud835\uddfb \ud835\udde3\ud835\ude02\ud835\uddff\ud835\uddfd\ud835\uddfc\ud835\ude00\ud835\uddf2: Moving real traffic to your backup region every month finds bugs while you are calm.\n\nWhen was the last time your team actually failed over production traffic on purpose?\n\nhttps://bencane.com/posts/2026-11-25-failover-often/\n\n#SystemDesign #DevOps #SoftwareEngineering"
+  },
+  "email_sent": true
+}

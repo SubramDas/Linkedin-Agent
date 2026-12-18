@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Nano Banana 3",
+    "selected_link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "selected_source": "Google DeepMind / Hacker News",
+    "virality_score": 95,
+    "why_it_matters": "Google's Nano Banana 3 solves AI image generation's biggest headache by splitting images into editable layers, live SVG text, and exact HEX colors instead of flat pixels.",
+    "hook_angle": "AI image tools are finally moving from reroll slot machines to real, layered design assets developers can edit in code."
+  },
+  "draft": {
+    "hook": "AI image tools used to force you to reroll an entire picture just to fix one tiny detail.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "AI image tools used to force you to reroll an entire picture just to fix one tiny detail.\n\nGoogle DeepMind just launched Nano Banana 3, an image model that gives you real editable layers and live text instead of one flat file.\n\n\u26a1 \ud835\udde5\ud835\uddf2\ud835\uddee\ud835\uddf9 \ud835\udddf\ud835\uddee\ud835\ude06\ud835\uddf2\ud835\uddff\ud835\ude00: It splits any image into separate backgrounds, objects, and text while filling hidden pixels behind them.\n\ud83d\udca1 \ud835\udddf\ud835\uddf6\ud835\ude03\ud835\uddf2 \ud835\udde6\ud835\udde9\ud835\uddda\ud835\ude00 \ud835\ude03\ud835\uddf6\ud835\uddee \ud835\uddd4\ud835\udde3\ud835\udddc: Developers can export layered SVGs and change text later without calling the model again.\n\ud83d\udccc \ud835\uddd8\ud835\ude05\ud835\uddee\ud835\uddf0\ud835\ude01 \ud835\uddd5\ud835\uddff\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\uddf9\ud835\uddfc\ud835\uddff\ud835\ude00: You can pass exact HEX codes and font names to keep product shots consistent.\n\nAre editable AI layers finally enough to replace manual photo editing for product teams?\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\n\n#ArtificialIntelligence #DesignSystems #GoogleDeepMind"
+  },
+  "email_sent": true
+}

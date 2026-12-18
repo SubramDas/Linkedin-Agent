@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "selected_link": "https://github.com/QuixiAI/nvdriver",
+    "selected_source": "Hacker News / GitHub",
+    "virality_score": 99,
+    "why_it_matters": "A clean-room Rust Linux kernel driver now works as a drop-in replacement for NVIDIA's proprietary module while unlocking restricted features like P2P and GPUDirect RDMA.",
+    "hook_angle": "Open-source Rust just broke NVIDIA's artificial software locks on consumer and datacenter GPUs without breaking CUDA or PyTorch."
+  },
+  "draft": {
+    "hook": "Someone just wrote an open-source Rust Linux driver for Nvidia GPUs\u2014and unlocked features Nvidia hid behind paywalls.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Someone just wrote an open-source Rust Linux driver for Nvidia GPUs\u2014and unlocked features Nvidia hid behind paywalls.\n\nNvdriver is a clean-room kernel driver written in Rust that drops right in for Nvidia's closed driver without breaking CUDA or PyTorch.\n\n\u26a1 \ud835\udde8\ud835\uddfb\ud835\uddf9\ud835\uddfc\ud835\uddf0\ud835\uddf8\ud835\ude00 \ud835\udddb\ud835\uddee\ud835\uddff\ud835\uddf1\ud835\ude04\ud835\uddee\ud835\uddff\ud835\uddf2 \ud835\udddf\ud835\uddf6\ud835\uddfa\ud835\uddf6\ud835\ude01\ud835\ude00: It turns on fast GPU-to-GPU transfers and video streams that Nvidia normally blocks on consumer cards.\n\ud83d\udca1 \ud835\uddd9\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\udde0\ud835\uddf2\ud835\uddfa\ud835\uddfc\ud835\uddff\ud835\ude06: Older cards like the Tesla V100 get up to 26% more memory bandwidth right out of the box.\n\ud83d\udccc \ud835\udded\ud835\uddf2\ud835\uddff\ud835\uddfc \ud835\uddd6\ud835\uddfc\ud835\uddf1\ud835\uddf2 \ud835\uddd6\ud835\uddf5\ud835\uddee\ud835\uddfb\ud835\uddf4\ud835\uddf2\ud835\ude00: Stock tools like PyTorch, llama.cpp, and nvidia-smi keep working without any tweaks.\n\nWould you trust an open-source Rust kernel driver on your GPU servers?\n\nhttps://github.com/QuixiAI/nvdriver\n\n#Rust #Linux #Nvidia"
+  },
+  "email_sent": true
+}

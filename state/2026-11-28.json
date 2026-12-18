@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-28",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "selected_link": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "selected_source": "Google Research / Hacker News",
+    "virality_score": 94,
+    "why_it_matters": "Google Research's DeepCrossAttention replaces standard transformer skip connections with learnable depth-wise routing, hitting the same model quality up to 3x faster.",
+    "hook_angle": "Instead of throwing more GPUs at training, rethinking how transformer layers pass signals across depth can speed up training by up to 3x."
+  },
+  "draft": {
+    "hook": "Training AI models just got up to 3x faster without needing bigger GPU clusters.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Training AI models just got up to 3x faster without needing bigger GPU clusters.\n\nGoogle Research built DeepCrossAttention, a smart upgrade to transformer skip connections that keeps early layer signals from fading out.\n\n\u26a1 \ud835\udde6\ud835\ude01\ud835\uddfc\ud835\uddfd\ud835\ude00 \ud835\udde6\ud835\uddf6\ud835\uddf4\ud835\uddfb\ud835\uddee\ud835\uddf9 \ud835\udddf\ud835\uddfc\ud835\ude00\ud835\ude00: Instead of blindly adding layers together, each layer picks what it needs from earlier ones.\n\ud83d\udca1 \ud835\udde1\ud835\uddf2\ud835\uddee\ud835\uddff\ud835\uddf9\ud835\ude06 \ud835\uddd9\ud835\uddff\ud835\uddf2\ud835\uddf2 \ud835\udde6\ud835\uddfd\ud835\uddf2\ud835\uddf2\ud835\uddf1: Models reach the same accuracy up to 3x faster with almost zero extra parameters.\n\ud83d\udccc \ud835\udde6\ud835\uddfa\ud835\uddee\ud835\uddff\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\udde6\ud835\ude01\ud835\uddff\ud835\ude02\ud835\uddf0\ud835\ude01\ud835\ude02\ud835\uddff\ud835\uddf2: Small math tweaks in model wiring are beating brute-force compute spending.\n\nAre architectural tweaks like this the real way to cut AI training costs?\n\nhttps://research.google/blog/supercharging-transformer-residual-connections/\n\n#MachineLearning #ArtificialIntelligence #DeepLearning"
+  },
+  "email_sent": true
+}

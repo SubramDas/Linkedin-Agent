@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-12",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "AWS releases official open-source AWS Emulator for local cloud testing",
+    "selected_link": "https://github.com/aws/aws-emulator",
+    "selected_source": "Hacker News",
+    "virality_score": 94,
+    "why_it_matters": "AWS released a free, official local emulator for AWS APIs to test software and AI agents offline without an AWS account.",
+    "hook_angle": "AWS enters the local emulation arena, challenging LocalStack and simplifying local cloud testing."
+  },
+  "draft": {
+    "hook": "Local cloud testing just changed forever. AWS finally shipped its own official emulator.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Local cloud testing just changed forever. AWS finally shipped its own official emulator.\n\nAWS just open-sourced AWS Emulator\u2014a local server running AWS APIs on your machine without an AWS account or cloud bills.\n\n\u26a1 \ud835\udded\ud835\uddf2\ud835\uddff\ud835\uddfc \ud835\uddd4\ud835\uddea\ud835\udde6 \ud835\uddd4\ud835\uddf0\ud835\uddf0\ud835\uddfc\ud835\ude02\ud835\uddfb\ud835\ude01: Run local tests, mocks, and CI pipelines completely offline.\n\ud83d\udca1 \ud835\uddd5\ud835\ude02\ud835\uddf6\ud835\uddf9\ud835\ude01 \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\uddd4\ud835\udddc \ud835\uddd4\ud835\uddf4\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\ude00: Native hooks allow coding agents to spin up emulated AWS environments instantly.\n\ud83d\udccc \ud835\udddf\ud835\uddfc\ud835\uddf0\ud835\uddee\ud835\uddf9\ud835\udde6\ud835\ude01\ud835\uddee\ud835\uddf0\ud835\uddf8 \ud835\udde5\ud835\uddf6\ud835\ude03\ud835\uddee\ud835\uddf9: First-party parity directly from Amazon challenges third-party tooling.\n\nWill you drop third-party cloud mocking tools for Amazon's native emulator?\n\nhttps://github.com/aws/aws-emulator\n\n#AWS #CloudEngineering #DevOps"
+  },
+  "email_sent": true
+}

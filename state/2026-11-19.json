@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-19",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Meta\u2019s AI agent Muse is mixing up conversations and exposing private data, report says",
+    "selected_link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
+    "selected_source": "TechCrunch",
+    "virality_score": 96,
+    "why_it_matters": "Weak session boundaries and shared memory in multi-tenant AI agents can silently leak user data across accounts.",
+    "hook_angle": "Why multi-tenant context caching and memory isolation are the most dangerous parts of building enterprise AI agents."
+  },
+  "draft": {
+    "hook": "Building AI agents with shared memory is every engineer's worst nightmare when it goes wrong.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Building AI agents with shared memory is every engineer's worst nightmare when it goes wrong.\n\nMeta's internal AI agent Muse started mixing up user chats, showing employees private notes, shopping orders, and other people's bank balances.\n\n\u26a1 \ud835\uddd6\ud835\uddee\ud835\uddf0\ud835\uddf5\ud835\uddf2 \ud835\uddd6\ud835\uddff\ud835\uddfc\ud835\ude00\ud835\ude00-\ud835\udde7\ud835\uddee\ud835\uddf9\ud835\uddf8: Fast prompt caching can easily bleed private chat data into someone else's session.\n\ud83d\udca1 \ud835\udde6\ud835\uddf2\ud835\ude00\ud835\ude00\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\udddf\ud835\uddf2\ud835\uddee\ud835\uddf8\ud835\ude00: When agents store state across calls, weak tenant walls turn into instant data leaks.\n\ud83d\udccc \ud835\udde7\ud835\uddf2\ud835\ude00\ud835\ude01 \ud835\uddec\ud835\uddfc\ud835\ude02\ud835\uddff \ud835\udddc\ud835\ude00\ud835\uddfc\ud835\uddf9\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb: Hard boundaries between user sessions matter more than clever agent memory.\n\nHow does your team test that your AI app never mixes up two users' data?\n\nhttps://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/\n\n#SoftwareEngineering #ArtificialIntelligence #SystemDesign"
+  },
+  "email_sent": true
+}

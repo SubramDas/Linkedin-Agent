@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-21",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Lean verification of the Riemann Hypothesis",
+    "selected_link": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "selected_source": "Lean Community Blog",
+    "virality_score": 100,
+    "why_it_matters": "The 167-year-old Riemann Hypothesis has been formally solved and certified in code by the Lean theorem prover community.",
+    "hook_angle": "Math's biggest problem was proven not on a chalkboard, but across 17 million lines of code verified by software compilers."
+  },
+  "draft": {
+    "hook": "Mathematics' biggest unsolved puzzle just fell\u2014and it was verified by code.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Mathematics' biggest unsolved puzzle just fell\u2014and it was verified by code.\n\nThe Lean and Mathlib communities officially confirmed that the 167-year-old Riemann Hypothesis has been solved and checked across 17 million lines of proof code.\n\n\u26a1 \ud835\uddd6\ud835\uddf5\ud835\uddf2\ud835\uddf0\ud835\uddf8\ud835\uddf2\ud835\uddf1 \ud835\uddef\ud835\ude06 \ud835\uddd6\ud835\uddfc\ud835\uddfa\ud835\uddfd\ud835\uddf6\ud835\uddf9\ud835\uddf2\ud835\uddff\ud835\ude00: Multiple independent software kernels verified every single step with zero human error.\n\ud83d\udca1 \ud835\udde1\ud835\uddfc \ud835\udde0\ud835\uddfc\ud835\uddff\ud835\uddf2 \ud835\udde3\ud835\uddf2\ud835\uddf2\ud835\uddff \ud835\udde5\ud835\uddf2\ud835\ude03\ud835\uddf6\ud835\uddf2\ud835\ude04 \ud835\uddd7\ud835\uddf2\ud835\uddf9\ud835\uddee\ud835\ude06\ud835\ude00: Instead of years waiting on math journals, the community verified the full proof in hours.\n\ud83d\udccc \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddd9\ud835\ude02\ud835\ude01\ud835\ude02\ud835\uddff\ud835\uddf2 \ud835\uddfc\ud835\uddf3 \ud835\udde7\ud835\uddff\ud835\ude02\ud835\ude01\ud835\uddf5: Software and theorem provers are officially replacing chalkboards for complex science.\n\nWill all future scientific breakthroughs be written and verified in code first?\n\nhttps://leanprover-community.github.io/blog/posts/riemann-hypothesis/\n\n#ComputerScience #SoftwareEngineering #Mathematics"
+  },
+  "email_sent": true
+}

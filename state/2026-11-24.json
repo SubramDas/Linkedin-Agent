@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-24",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+    "selected_link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+    "selected_source": "TechCrunch",
+    "virality_score": 98,
+    "why_it_matters": "Nearly half of all new tracks submitted to streaming platforms are AI-generated slop that receive zero plays, forcing platforms to purge millions of synthetic songs.",
+    "hook_angle": "The dark side of frictionless AI content generation is here: platforms are being overwhelmed by synthetic spam nobody listens to."
+  },
+  "draft": {
+    "hook": "Almost half of all new songs uploaded to streaming apps are made by AI\u2014and nobody is listening.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "Almost half of all new songs uploaded to streaming apps are made by AI\u2014and nobody is listening.\n\nTidal announced it is deleting up to 29 million AI-generated songs after finding that 96% of them got zero streams.\n\n\u26a1 \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde6\ud835\uddfd\ud835\uddee\ud835\uddfa \ud835\uddd9\ud835\uddf9\ud835\uddfc\ud835\uddfc\ud835\uddf1: 43% of all new tracks sent to Tidal were churned out purely by AI tools.\n\ud83d\udca1 \ud835\udded\ud835\uddf2\ud835\uddff\ud835\uddfc \ud835\udddf\ud835\uddf6\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfb\ud835\ude00: Millions of fake songs sat on servers eating storage without a single play.\n\ud83d\udccc \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde1\ud835\uddf2\ud835\ude04 \ud835\uddd5\ud835\uddee\ud835\uddfb: Tidal will now auto-reject over 80,000 synthetic tracks every single day.\n\nShould Spotify and YouTube Music ban fully AI-generated tracks too?\n\nhttps://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/\n\n#ArtificialIntelligence #Streaming #TechNews"
+  },
+  "email_sent": true
+}

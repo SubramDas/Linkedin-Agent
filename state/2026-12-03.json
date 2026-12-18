@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "scouted_articles": null,
+  "curated_topic": {
+    "selected_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "selected_link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "selected_source": "TechCrunch",
+    "virality_score": 94,
+    "why_it_matters": "Writing code with AI is easy, but relying on AI agents to review and verify code across huge enterprise repos is still unreliable without human judgment.",
+    "hook_angle": "Stacking more AI review agents just burns tokens\u2014testing shows AI judges even flip their answers when asked the same question twice."
+  },
+  "draft": {
+    "hook": "AI can write code all day, but letting AI review its own code is still a trap.",
+    "key_takeaways": [],
+    "discussion_question": "",
+    "hashtags": [],
+    "full_post": "AI can write code all day, but letting AI review its own code is still a trap.\n\nSonar's CEO warned at AI Dev that fully hands-off AI coding factories still break down when checking real, messy company codebases.\n\n\u26a1 \ud835\uddd4\ud835\udddc \ud835\udddd\ud835\ude02\ud835\uddf1\ud835\uddf4\ud835\uddf2\ud835\ude00 \ud835\uddd9\ud835\uddf9\ud835\uddf6\ud835\uddfd-\ud835\uddd9\ud835\uddf9\ud835\uddfc\ud835\uddfd: Tests show AI code reviewers often change their minds when asked the same thing twice.\n\ud83d\udca1 \ud835\udde0\ud835\uddfc\ud835\uddff\ud835\uddf2 \ud835\uddd4\ud835\uddf4\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\ude00, \ud835\udde0\ud835\uddfc\ud835\uddff\ud835\uddf2 \ud835\uddd5\ud835\uddf6\ud835\uddf9\ud835\uddf9\ud835\ude00: Stacking extra AI bots on top of each other burns tokens without fixing quality.\n\ud83d\udccc \ud835\udddb\ud835\ude02\ud835\uddfa\ud835\uddee\ud835\uddfb\ud835\ude00 \ud835\udde2\ud835\ude04\ud835\uddfb \ud835\uddd6\ud835\uddfc\ud835\uddfb\ud835\ude01\ud835\uddf2\ud835\ude05\ud835\ude01: Engineers are still needed to set clear rules and spot bugs across huge systems.\n\nDo you trust an AI reviewer to approve your pull requests without a human check?\n\nhttps://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/\n\n#SoftwareEngineering #ArtificialIntelligence #CodeQuality"
+  },
+  "email_sent": true
+}

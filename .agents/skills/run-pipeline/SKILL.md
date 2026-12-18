@@ -30,15 +30,20 @@ Evaluate all scouted articles using your own model intelligence.
 Write the post directly using your model's authentic voice following these strict rules:
 
 1. **Word Count:** STRICTLY under 120–130 words total (readable in 20 seconds on mobile).
-2. **Forbidden:**
+2. **Readability & Tone (Human & Simple):**
+   - Use plain, everyday English that anyone can read in one breath (aim for 6th–8th grade readability).
+   - Write short, clear sentences. Avoid long compound sentences and nested clauses.
+   - Sound like a friendly engineer talking to a peer over coffee—not a whitepaper or PR press release.
+   - Replace complex words with simpler ones (e.g., use "fixes" instead of "remediates", "rules" instead of "paradigms", "breaks" instead of "degrades reliability").
+3. **Forbidden:**
    - DO NOT start with "Imagine..." or "Imagine this".
    - DO NOT use the rigid repetitive formula `Emoji + The [Noun]:` on every line.
-   - NO corporate fluff ('game-changer', 'testament', 'delve', 'pivotal').
-3. **Structure:**
-   - **Hook (1–2 punchy lines):** A bold observation, contrarian angle, or tectonic shift that stops the scroll.
-   - **Context (1 crisp sentence):** What happened in plain English.
-   - **Key Takeaways (Exactly 3 bullets, STRICTLY 1 SHORT LINE EACH):** High-density observations using visual emojis (⚡, 💡, 📌, 🔍) and occasional Unicode bold text (e.g. 𝗧𝗵𝗲 𝗦𝗵𝗶𝗳𝘁:).
-   - **Discussion Question (1 provocative sentence):** Forces senior tech pros to comment.
+   - NO corporate fluff or stiff vocabulary ('game-changer', 'testament', 'delve', 'pivotal', 'paradox', 'discrepancy').
+4. **Structure:**
+   - **Hook (1–2 punchy lines):** A simple, clear statement or question that grabs attention.
+   - **Context (1 crisp sentence):** What happened in plain everyday English.
+   - **Key Takeaways (Exactly 3 bullets, STRICTLY 1 SHORT LINE EACH):** Simple, high-impact points with visual emojis (⚡, 💡, 📌, 🔍) and Unicode bold tags (e.g. 𝗧𝗵𝗲 𝗥𝗶𝘀𝗸:).
+   - **Discussion Question (1 simple sentence):** An easy-to-answer question that sparks casual debate.
    - **Link:** Original source URL on its own line.
    - **Hashtags:** 3 relevant hashtags.
 
